@@ -1,7 +1,7 @@
 
 # **SpatialMentor guide: Using Manifold GIS (v8) for beginners**
 
-Welcome to Using Manifold GIS (v8) for beginners guide! The major goal is to compile basic information to help beginners while using Manifold. [[Just take me to the guide|home#getting-started]]!
+Welcome to Using Manifold GIS (v8) for beginners guide! The major goal is to compile basic information to help beginners while using Manifold. [[Just take me to the guide|home#manifold-gis-getting-started]]!
 
 [![SpatialMentor](http://i.imgur.com/WjSqk4Q.png)](http://www.spatialmentor.com)
 ######Source: http://gisgeography.com/what-gis-geographic-information-systems/
@@ -26,13 +26,15 @@ If you see an error or would like to have or provide a better explanation **why 
 
 Read more about [SpatialMentor.com](http://www.spatialmentor.com) and check out another resources.
 
-## Getting started
+## Manifold GIS: Getting started
 
-2. GIS terminology by Manifold.
-2. Manifold GUI.
-3. Mini project: Create a GIS project with Content and update it.
-4. Mini project: Introduction to GIS programming.
+1. GIS terminology by Manifold
+2. Manifold GUI
+3. Mini project: Dataset management - create and update data
+4. Mini project: Introduction to Manifold GIS programming
 
 ## Tips & Tricks
-Handling drawings
-Handling images
+
+Handling drawings...
+
+Handling images...
